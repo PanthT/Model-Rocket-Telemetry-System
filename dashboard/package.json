@@ -1,0 +1,13 @@
+{
+  "name": "rocket-telemetry-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Arduino and Gqrx telemetry dashboard",
+  "scripts": {
+    "start": "node dashboard.js",
+    "demo": "node dashboard.js --demo"
+  },
+  "dependencies": {
+    "serialport": "^13.0.0"
+  }
+}
